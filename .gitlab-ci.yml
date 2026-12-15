@@ -1,0 +1,55 @@
+# Läuft bei jedem Push auf GitLab:
+#   1. zeigt die neu hinzugekommenen Programmzeilen
+#   2. prüft den Python-Code, ohne ihn auszuführen (statische Analyse mit Ruff)
+# Der Job schlägt nur bei echten Fehlern fehl, zum Beispiel bei Syntaxfehlern
+# oder unbekannten Namen. Hinweise zum Stil werden nur angezeigt.
+
+stages:
+  - build
+
+build:
+  stage: build
+  image: python:3.12
+  variables:
+    GIT_DEPTH: "0"          # gesamte Historie laden, nötig für den Vergleich
+    MAX_ZEILEN: "40"        # so viele neue Zeilen werden höchstens angezeigt
+    PIP_ROOT_USER_ACTION: ignore
+    PIP_DISABLE_PIP_VERSION_CHECK: "1"
+  script:
+    - |
+      if [ -z "$(git ls-files '*.py')" ]; then
+        echo "Noch keine Python-Dateien im Projekt, nichts zu prüfen."
+        exit 0
+      fi
+    - |
+      # Vergleichsstand: letzter Push, sonst voriger Commit, sonst leeres Projekt
+      BASIS="$CI_COMMIT_BEFORE_SHA"
+      if ! git merge-base --is-ancestor "$BASIS" HEAD 2>/dev/null; then
+        BASIS=$(git rev-parse --verify --quiet HEAD~1 || git hash-object -t tree /dev/null)
+      fi
+      echo "=== Neue Programmzeilen (ohne Leerzeilen) ==="
+      git -c core.quotepath=false diff --unified=0 --no-color --no-ext-diff "$BASIS" HEAD -- '*.py' | awk -v max="$MAX_ZEILEN" '
+        /^diff --git / { kopf = 1; next }
+        kopf && /^\+\+\+ / { datei = substr($0, 7); next }
+        /^@@ / { kopf = 0; split($3, teil, ","); nr = substr(teil[1], 2) + 0; next }
+        !kopf && /^\+/ {
+          text = substr($0, 2)
+          if (text ~ /[^ \t\r]/) {
+            summe++
+            if (!(datei in anzahl)) dateien[++n] = datei
+            anzahl[datei]++
+            if (summe <= max) printf "%s:%d: %s\n", datei, nr, text
+          }
+          nr++
+        }
+        END {
+          if (summe > max) printf "... und %d weitere Zeilen\n", summe - max
+          print ""
+          for (i = 1; i <= n; i++) printf "%5d  %s\n", anzahl[dateien[i]], dateien[i]
+          printf "%5d  neue Zeilen insgesamt\n", summe
+        }'
+    - pip install --quiet ruff==0.17.7
+    - echo "=== Hinweise (Stil, Docstrings, Typangaben) ==="
+    - ruff check --exit-zero --output-format=concise --line-length=100 --select=E,F,W,N,D103,ANN001,ANN201 .
+    - echo "=== Fehler (müssen behoben werden) ==="
+    - ruff check --output-format=concise --select=E9,F63,F7,F82 .

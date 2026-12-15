@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-labelledby="titel beschreibung">
+  <title id="titel">Imperia programmiert Python</title>
+  <desc id="beschreibung">Stilisierte Imperia im Konstanzer Hafen mit einer Schlange und geschweiften Klammern in den Händen, daneben ein Editorfenster mit Python-Code</desc>
+  <defs>
+    <linearGradient id="himmel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8ecae6"/>
+      <stop offset="1" stop-color="#e8f4f8"/>
+    </linearGradient>
+    <linearGradient id="stein" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f1e4c8"/>
+      <stop offset="1" stop-color="#cdb68d"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Himmel, Sonne, Alpen, See -->
+  <rect width="800" height="450" fill="url(#himmel)"/>
+  <circle cx="745" cy="55" r="26" fill="#ffd43b"/>
+  <path d="M0 335 L70 285 L130 315 L215 265 L300 318 L380 280 L460 322 L540 275 L620 315 L705 262 L800 320 V345 H0 Z" fill="#a9bfd0"/>
+  <path d="M215 265 L193 279 L208 284 L219 278 L236 278 Z M705 262 L682 278 L699 283 L710 276 L724 274 Z" fill="#ffffff"/>
+  <rect y="335" width="800" height="115" fill="#2a7f9e"/>
+  <g stroke="#7cc0d8" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M40 375 q12 -8 24 0 t24 0 t24 0"/>
+    <path d="M210 360 q12 -8 24 0 t24 0"/>
+    <path d="M330 400 q12 -8 24 0 t24 0 t24 0"/>
+    <path d="M110 425 q12 -8 24 0 t24 0"/>
+    <path d="M735 365 q10 -8 20 0 t20 0"/>
+  </g>
+
+  <!-- Mole und Sockel -->
+  <path d="M490 405 H800 V450 H470 Z" fill="#8d8d86"/>
+  <path d="M490 405 H800 V414 H486 Z" fill="#b4b4ab"/>
+  <rect x="560" y="352" width="100" height="54" fill="#a39a88"/>
+  <rect x="550" y="343" width="120" height="12" rx="3" fill="#beb5a2"/>
+
+  <!-- Imperia -->
+  <g stroke="#9c8660" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Arme: Kontur und Füllung -->
+    <g fill="none">
+      <path d="M588 190 L545 205 L528 150" stroke="#9c8660" stroke-width="22"/>
+      <path d="M632 190 L675 205 L692 150" stroke="#9c8660" stroke-width="22"/>
+      <path d="M588 190 L545 205 L528 150" stroke="#eadbbb" stroke-width="18"/>
+      <path d="M632 190 L675 205 L692 150" stroke="#d6c19a" stroke-width="18"/>
+    </g>
+    <!-- Gewand -->
+    <path d="M582 178 Q610 168 638 178 Q644 215 633 240 Q652 295 660 343 H560 Q568 295 587 240 Q576 215 582 178 Z" fill="url(#stein)"/>
+    <path d="M587 240 Q610 250 633 240" fill="none" stroke-width="4"/>
+    <path d="M600 252 Q590 300 584 340 M611 254 V340 M622 252 Q632 300 638 340" fill="none"/>
+    <!-- Hals, Haare, Kopf -->
+    <rect x="602" y="152" width="16" height="22" fill="#eadbbb"/>
+    <path d="M590 132 Q584 160 592 172 Q600 168 600 150 Z M630 132 Q636 160 628 172 Q620 168 620 150 Z" fill="#c4ab7d"/>
+    <ellipse cx="610" cy="138" rx="18" ry="22" fill="#f1e4c8"/>
+    <!-- Kopfschmuck -->
+    <path d="M589 127 Q570 112 578 92 Q592 84 610 100 Q628 84 642 92 Q650 112 631 127 Q610 116 589 127 Z" fill="url(#stein)"/>
+    <circle cx="578" cy="91" r="5" fill="#ffd43b"/>
+    <circle cx="642" cy="91" r="5" fill="#ffd43b"/>
+    <circle cx="610" cy="109" r="4" fill="#ffd43b"/>
+    <!-- Gesicht -->
+    <path d="M600 137 h6 M614 137 h6" fill="none"/>
+    <path d="M603 148 Q610 154 617 148" fill="none"/>
+    <!-- Hände als Schalen -->
+    <path d="M506 140 Q528 162 550 140 Z" fill="#eadbbb"/>
+    <path d="M670 140 Q692 162 714 140 Z" fill="#d6c19a"/>
+  </g>
+
+  <!-- Linke Hand: Schlange -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M512 133 H540 Q551 133 551 123 Q551 113 540 113 H520 Q509 113 509 103 Q509 92 521 92 H534" stroke="#1e4f78" stroke-width="14"/>
+    <path d="M512 133 H540 Q551 133 551 123 Q551 113 540 113 H520 Q509 113 509 103 Q509 92 521 92 H534" stroke="#3f7fb5" stroke-width="10"/>
+    <path d="M547 92 h8 m0 0 l5 -4 m-5 4 l5 4" stroke="#d62828" stroke-width="2"/>
+  </g>
+  <ellipse cx="537" cy="91" rx="12" ry="9" fill="#3f7fb5" stroke="#1e4f78" stroke-width="2"/>
+  <circle cx="540" cy="88" r="2.5" fill="#ffffff"/>
+
+  <!-- Rechte Hand: Klammern -->
+  <circle cx="692" cy="113" r="26" fill="#ffd43b" stroke="#c99a06" stroke-width="2"/>
+  <text x="692" y="122" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="26" font-weight="bold" text-anchor="middle" fill="#1e4f78">{ }</text>
+
+  <!-- Editorfenster -->
+  <rect x="36" y="46" width="420" height="218" rx="10" fill="#1e2430"/>
+  <path d="M36 78 V56 Q36 46 46 46 H446 Q456 46 456 56 V78 Z" fill="#323b4c"/>
+  <circle cx="56" cy="62" r="5.5" fill="#ff5f57"/>
+  <circle cx="74" cy="62" r="5.5" fill="#febc2e"/>
+  <circle cx="92" cy="62" r="5.5" fill="#28c840"/>
+  <g font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" fill="#e6e6e6">
+    <text x="246" y="67" font-size="13" text-anchor="middle" fill="#b8c0cc">imperia.py</text>
+    <text x="56" y="110"><tspan fill="#ff8fa3">def</tspan> <tspan fill="#8ecae6">gruss</tspan>(name: str) -&gt; str:</text>
+    <text x="94.5" y="136"><tspan fill="#ff8fa3">return</tspan> <tspan fill="#b5e48c">"Hallo "</tspan> + name</text>
+    <text x="56" y="176"><tspan fill="#8ecae6">print</tspan>(gruss(<tspan fill="#b5e48c">"Konstanz"</tspan>))</text>
+    <path d="M56 196 H436" stroke="#4a5568"/>
+    <text x="56" y="222" fill="#8a94a6">$ python imperia.py</text>
+    <text x="56" y="244" fill="#ffd43b">Hallo Konstanz</text>
+  </g>
+</svg>

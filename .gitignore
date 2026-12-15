@@ -1,0 +1,10 @@
+# Personenbezogene Daten – nicht veröffentlichen
+abgaben/
+namen-*.txt
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
