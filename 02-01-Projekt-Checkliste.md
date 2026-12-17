@@ -2,9 +2,9 @@
 
 HTWG Konstanz
 
-**Name:** 
-**Projekt:** 
-**Stand vom:** 
+**Name: Katrin Geiger** 
+**Projekt:Terminal Dungeon** 
+**Stand vom: 17.12.2026** 
 
 **Ziel:** KIB mindestens 20 Punkte · GIB mindestens 15 Punkte (ein Punkt = ein gesetzter Haken bei einem der 31 Punkte; die Kästchen 1–4 der Selbsteinschätzung zählen nicht mit)
 
@@ -31,15 +31,15 @@ HTWG Konstanz
     - [ ] 1 · Nur mit KI
     - [ ] 2 · Mit Hilfe
     - [ ] 3 · Selbstständig
-    - [ ] 4 · Kann es erklären
+    - [x] 4 · Kann es erklären
 - [ ] Ich setze passende Datentypen ein (`int`, `float`, `str`, `bool`) und wandle bei Bedarf um.
     - [ ] 1 · Nur mit KI
     - [ ] 2 · Mit Hilfe
-    - [ ] 3 · Selbstständig
+    - [x] 3 · Selbstständig
     - [ ] 4 · Kann es erklären
 - [ ] Ich benutze Konstanten für feste Werte statt sie mehrfach im Code zu wiederholen.
     - [ ] 1 · Nur mit KI
-    - [ ] 2 · Mit Hilfe
+    - [x] 2 · Mit Hilfe
     - [ ] 3 · Selbstständig
     - [ ] 4 · Kann es erklären
 
@@ -48,26 +48,26 @@ HTWG Konstanz
 - [ ] Ich habe eigene Funktionen mit klarer Schnittstelle geschrieben: Name, Parameter, Rückgabetyp.
     - [ ] 1 · Nur mit KI
     - [ ] 2 · Mit Hilfe
-    - [ ] 3 · Selbstständig
+    - [x] 3 · Selbstständig
     - [ ] 4 · Kann es erklären
 - [ ] Meine Funktionen sind dokumentiert (Docstring).
     - [ ] 1 · Nur mit KI
-    - [ ] 2 · Mit Hilfe
+    - [x] 2 · Mit Hilfe
     - [ ] 3 · Selbstständig
     - [ ] 4 · Kann es erklären
 - [ ] Ich nutze fremde Funktionen anhand ihrer Dokumentation, z.B. aus py5.
     - [ ] 1 · Nur mit KI
-    - [ ] 2 · Mit Hilfe
+    - [x] 2 · Mit Hilfe
     - [ ] 3 · Selbstständig
     - [ ] 4 · Kann es erklären
 - [ ] Ich importiere Module und nutze ihre Funktionen, z.B. `random` oder `math`.
     - [ ] 1 · Nur mit KI
-    - [ ] 2 · Mit Hilfe
+    - [x] 2 · Mit Hilfe
     - [ ] 3 · Selbstständig
     - [ ] 4 · Kann es erklären
 - [ ] Ich lagere eigene Funktionen in ein eigenes Modul aus und importiere es.
     - [ ] 1 · Nur mit KI
-    - [ ] 2 · Mit Hilfe
+    - [x] 2 · Mit Hilfe
     - [ ] 3 · Selbstständig
     - [ ] 4 · Kann es erklären
 
@@ -77,33 +77,33 @@ HTWG Konstanz
     - [ ] 1 · Nur mit KI
     - [ ] 2 · Mit Hilfe
     - [ ] 3 · Selbstständig
-    - [ ] 4 · Kann es erklären
+    - [x] 4 · Kann es erklären
 - [ ] Ich formuliere Bedingungen als Ausdrücke mit Vergleichen und `and`, `or`, `not`.
     - [ ] 1 · Nur mit KI
     - [ ] 2 · Mit Hilfe
-    - [ ] 3 · Selbstständig
+    - [x] 3 · Selbstständig
     - [ ] 4 · Kann es erklären
 
 ### 04 Wiederholungen
 
 - [ ] Ich nutze `for`-Schleifen.
     - [ ] 1 · Nur mit KI
-    - [ ] 2 · Mit Hilfe
+    - [x] 2 · Mit Hilfe
     - [ ] 3 · Selbstständig
     - [ ] 4 · Kann es erklären
 - [ ] Ich nutze `while`-Schleifen.
     - [ ] 1 · Nur mit KI
-    - [ ] 2 · Mit Hilfe
+    - [x] 2 · Mit Hilfe
     - [ ] 3 · Selbstständig
     - [ ] 4 · Kann es erklären
 - [ ] Ich steuere Schleifen gezielt mit `break` und `continue`.
     - [ ] 1 · Nur mit KI
-    - [ ] 2 · Mit Hilfe
+    - [x] 2 · Mit Hilfe
     - [ ] 3 · Selbstständig
     - [ ] 4 · Kann es erklären
 - [ ] Ich benutze verschachtelte Schleifen.
     - [ ] 1 · Nur mit KI
-    - [ ] 2 · Mit Hilfe
+    - [x] 2 · Mit Hilfe
     - [ ] 3 · Selbstständig
     - [ ] 4 · Kann es erklären
 
@@ -164,7 +164,7 @@ HTWG Konstanz
 ### 08 Exceptions
 
 - [ ] Ich fange erwartbare Fehler mit `try` und `except` ab.
-    - [ ] 1 · Nur mit KI
+    - [x] 1 · Nur mit KI
     - [ ] 2 · Mit Hilfe
     - [ ] 3 · Selbstständig
     - [ ] 4 · Kann es erklären
@@ -172,7 +172,7 @@ HTWG Konstanz
     - [ ] 1 · Nur mit KI
     - [ ] 2 · Mit Hilfe
     - [ ] 3 · Selbstständig
-    - [ ] 4 · Kann es erklären
+    - [x] 4 · Kann es erklären
 
 ---
 
@@ -182,7 +182,7 @@ HTWG Konstanz
 
 - [ ] Mein Programm läuft mit festen Werten fehlerfrei durch.
     - [ ] 1 · Nur mit KI
-    - [ ] 2 · Mit Hilfe
+    - [x] 2 · Mit Hilfe
     - [ ] 3 · Selbstständig
     - [ ] 4 · Kann es erklären
 
@@ -192,7 +192,7 @@ HTWG Konstanz
     - [ ] 1 · Nur mit KI
     - [ ] 2 · Mit Hilfe
     - [ ] 3 · Selbstständig
-    - [ ] 4 · Kann es erklären
+    - [x] 4 · Kann es erklären
 - [ ] Mein Programm reagiert auf die Mausposition.
     - [ ] 1 · Nur mit KI
     - [ ] 2 · Mit Hilfe
