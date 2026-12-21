@@ -16,20 +16,19 @@ What is your name, stranger?
 3:"Whatever your mom called me last night"''')
 question1= int(input("---please type 1, 2, or 3---" ))
 print("You chose: ", question1)
-if question1 == 1:
-    print('''Not a talker are ya'? 
-    It's alright, I'll call ya maidenless.''')
-    player_name = "maidenless"
-elif question1== 2:
-    player_name=input("please state your name:")
-    
-elif question1 == 3:
-    print('''Oh I think the fuck not!
-*He punches you square in the abdominal area, your spleen rupturing and you bleed out in minutes.
-Over a yo mama joke.''')
-    endings.funny_ending(question1)
-else:
-    while question1 != 1 or question1 != 2 or  question1 !=3:
+while question1 == 1 or question1 == 2 or  question1 ==3:
+    if question1 == 1:
+        print('''Not a talker are ya'? 
+        It's alright, I'll call ya maidenless.''')
+        player_name = "maidenless"
+    elif question1== 2:
+        player_name=input("please state your name:")
+    elif question1 == 3:
+        print('''Oh I think the fuck not!
+    *He punches you square in the abdominal area, your spleen rupturing and you bleed out in minutes.
+    Over a yo mama joke.''')
+        endings.funny_ending(question1)
+    else:
         print("I SAID 1,2 OR 3")
         question1= int(input("---please type 1, 2, or 3---" ))
     

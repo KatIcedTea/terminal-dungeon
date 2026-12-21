@@ -2,10 +2,9 @@
 import sys
 
 def funny_ending(reason:str) -> str:
-    """Im Falle einer Speziellen Antwortmöglichkeit, die riskant ist, 
-    wird das gespielt und der Player Stirbt, das System beendet sich"""
+    """In case of a risky choice, though funny, will kill the player and end the game"""
     print("---You chose: ", reason, '''and for this you'll have to answer to the gods.---
-Have fun, was hella funny to be honest.
+Have fun, it was really funny.
 You still die though.
 -----FUNNY DEATH ENDING-----''' )
     return sys.exit()
